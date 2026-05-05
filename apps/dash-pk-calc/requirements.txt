@@ -1,6 +1,6 @@
 # Switch into a virtual environment
 # pip install -r requirements.txt
-dash==1.0.2
-numpy>=1.16.2
+dash==2.15.0
+numpy>=2.4.4
 pandas>=0.24.2
-gunicorn==19.9.0
+gunicorn==22.0.0
